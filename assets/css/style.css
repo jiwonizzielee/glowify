@@ -52,6 +52,7 @@ button { font: inherit; cursor: pointer; background: none; border: none; color: 
 /* page background: cream with soft pink washes that repeat down the page */
 body {
   font-family: var(--font);
+  font-variant-ligatures: none; /* Manrope turns "(c)" into a copyright sign, breaking "501(c)(3)" */
   font-size: 1rem;
   font-weight: 400;
   line-height: 1.55;
